@@ -1,0 +1,26 @@
+doc_id,title,text,category
+D01,Image Classification,"Image classification assigns a label to an image based on the objects or scenes it contains. Convolutional neural networks learn visual patterns such as edges, textures, and shapes to recognize categories.",Computer Vision
+D02,Object Detection,"Object detection identifies and locates multiple objects in an image. Models predict bounding boxes and class labels, allowing systems to find where each object appears.",Computer Vision
+D03,Image Segmentation,"Image segmentation divides an image into meaningful pixel regions. Semantic segmentation assigns a class to every pixel, while instance segmentation separates individual objects.",Computer Vision
+D04,Convolutional Neural Networks,Convolutional neural networks use learnable filters to detect local patterns in images. Pooling and deeper layers build increasingly abstract visual representations.,Deep Learning
+D05,Transfer Learning,Transfer learning adapts a model trained on a large dataset to a new task. Reusing pretrained features can reduce training time and improve performance with limited labelled data.,Deep Learning
+D06,Data Augmentation,"Data augmentation expands training diversity through transformations such as rotation, cropping, flipping, and color changes. It can reduce overfitting and improve generalization.",Machine Learning
+D07,Natural Language Processing,"Natural language processing enables computers to process and analyze human language. Common tasks include classification, translation, summarization, information extraction, and question answering.",NLP
+D08,Tokenization,"Tokenization splits text into smaller units such as words, subwords, or characters. Tokens form the basic input units for many language processing pipelines.",NLP
+D09,Named Entity Recognition,"Named entity recognition locates and classifies entities such as people, organizations, locations, dates, and monetary values in text.",NLP
+D10,Sentiment Analysis,"Sentiment analysis estimates the opinion or emotional polarity expressed in text. Typical labels include positive, negative, and neutral.",NLP
+D11,Text Classification,"Text classification assigns predefined categories to documents or messages. Applications include spam filtering, topic tagging, and intent detection.",NLP
+D12,Word Embeddings,Word embeddings represent words as dense numerical vectors. Distributional training methods place words used in similar contexts near one another in vector space.,NLP
+D13,Sentence Embeddings,"Sentence embeddings map sentences or passages to dense vectors that capture semantic information. They support similarity search, clustering, and retrieval of paraphrased content.",Information Retrieval
+D14,TF-IDF,TF-IDF weights a term using its frequency in a document and its rarity across the collection. It creates sparse vectors useful for lexical information retrieval.,Information Retrieval
+D15,Cosine Similarity,Cosine similarity measures the angle-based similarity between two vectors. It is widely used to rank text documents by comparing vector direction rather than raw magnitude.,Information Retrieval
+D16,Semantic Search,Semantic search retrieves content based on conceptual meaning rather than relying only on exact keyword overlap. Dense vector representations can help match queries with paraphrased passages.,Information Retrieval
+D17,Search Engine Ranking,"Search ranking orders candidate documents by estimated relevance to a user query. Retrieval systems may combine lexical signals, semantic similarity, freshness, and quality features.",Information Retrieval
+D18,Recommendation Systems,"Recommendation systems suggest items a user may find useful. Collaborative filtering learns from user-item interactions, while content-based methods compare item attributes.",Applications
+D19,Collaborative Filtering,Collaborative filtering predicts preferences from patterns in user-item interactions. Users or items with similar interaction histories can inform recommendations.,Applications
+D20,Anomaly Detection,"Anomaly detection identifies observations that differ substantially from expected patterns. It is used in fraud monitoring, equipment maintenance, and network security.",Machine Learning
+D21,Clustering,Clustering groups data points based on similarity without requiring predefined class labels. K-means is a common algorithm that partitions observations around cluster centroids.,Machine Learning
+D22,Overfitting,"Overfitting occurs when a model learns training-specific noise and performs poorly on unseen examples. Regularization, more data, and validation help reduce this problem.",Machine Learning
+D23,Precision and Recall,Precision measures the fraction of retrieved items that are relevant. Recall measures the fraction of all relevant items that the system successfully retrieves.,Evaluation
+D24,Mean Reciprocal Rank,Mean Reciprocal Rank averages the reciprocal rank of the first relevant result across queries. It rewards systems that place a relevant item near the top.,Evaluation
+D25,Large Language Models,"Large language models are neural networks trained on large text collections to predict and generate language. They can support summarization, question answering, and conversational interfaces.",NLP

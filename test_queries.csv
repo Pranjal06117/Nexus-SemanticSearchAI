@@ -1,0 +1,11 @@
+query_id,query,relevant_doc_ids
+Q01,Which technique finds objects and their locations in a picture?,D02
+Q02,How can a model label what is shown in a photograph?,D01
+Q03,What approach divides a picture into pixel-level regions?,D03
+Q04,How can a pretrained network be adapted when only a small labelled dataset is available?,D05
+Q05,What method gives words numerical representations based on context?,D12
+Q06,How can a system retrieve passages that express the same idea using different wording?,D13|D16
+Q07,Which weighting method emphasizes terms frequent in one document but uncommon in the collection?,D14
+Q08,What metric measures how many retrieved results are actually relevant?,D23
+Q09,Which evaluation score rewards the rank position of the first correct search result?,D24
+Q10,What is the problem when a model memorizes training examples and fails on new data?,D22
